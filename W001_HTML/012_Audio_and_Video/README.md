@@ -126,8 +126,8 @@ It'll look something like this:
 You don't need to know all of that — just copy-paste.
 
 > [!WARNING]
-> Some sites refuse to load inside one. Use the embed URL instead of the normal URL:
-> ✅ <https://www.youtube.com/embed/QJ7jJvYXOcY>
+> Some sites refuse to load inside one. Use the embed URL instead of the normal URL:  
+> ✅ <https://www.youtube.com/embed/QJ7jJvYXOcY>  
 > ❌ <https://www.youtube.com/watch?v=QJ7jJvYXOcY>
 
 ---
