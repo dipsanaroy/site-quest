@@ -1,0 +1,19 @@
+# Normalize line endings to LF for text files
+* text=auto eol=lf
+
+# Ensure specific web files are treated as text
+*.html text
+*.css  text
+*.js   text
+*.md   text
+
+# Treat these media formats as binary
+*.jpg  binary
+*.png  binary
+*.webp binary
+*.avif binary
+*.svg  binary
+*.mp3  binary
+*.ogg  binary
+*.mp4  binary
+*.mov  binary

@@ -1,0 +1,16 @@
+/* ==========%%%%%%%%%%| HTML: GLOBAL STYLE [DARK MODE] |%%%%%%%%%%==========
+    
+    Don't worry, we'll come back to stylesheets next.
+*/
+
+/* Element Selectors: Dark Mode */
+body {
+    background-color: #333;
+    color: #ffffffec;
+}
+
+th, td {
+    border: 2px solid gray;
+    padding-left: 10px;
+    padding-right: 10px;
+}

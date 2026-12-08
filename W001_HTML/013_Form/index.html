@@ -1,0 +1,220 @@
+<!-- ==========%%%%%%%%%%| 013 |%%%%%%%%%%==========
+
+    # Goal: Create a vertically aligned feedback form
+
+    ---
+
+    # Instructions:
+
+        1. Create a heading and a form element
+        2. Glance through the "# Personal Info: Required Fields" section
+        3. Practice it by yourself
+        4. Glance through the second # section
+        5. Practice it by yourself
+        6. Repeat the same for the third and fourth # sections
+        7. Match it with the solution
+
+    ---
+
+    # Hint: First, read README.md inside this directory
+
+    ---
+
+    # Important: If you get stuck while practicing, read the Explanation section below. Not before!
+
+    ---
+
+    # Explanation:
+
+        * Inputs can be selected through their labels only if `id` is paired with `for`, like the
+            captcha radios where clicking the label selects the option. The gender radios have no
+            `id`/`for` pairing, so clicking the label does nothing.
+
+        * No MCQ: Radios that share the same name are grouped together, like the gender radios
+                  where only one can be picked.
+
+        * MCQ: Radios with different names are independent, like the captcha radios where we can
+                pick both.
+
+        * The last two stars in the rating section are not hidden for visual clarity.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form</title>
+    <link rel="stylesheet" href="../g-dark-mode.css">
+</head>
+
+<body>
+    <!-- ******************* HEADING ******************* -->
+
+    <h1>We don't disclose private information</h1>
+
+    <!-- ******************* FEEDBACK FORM ******************* -->
+
+    <form method="post">
+
+        <!-- =================================
+            # Personal Info: Required Fields
+            ================================ -->
+
+        <fieldset>
+            <legend>Personal Info (Required):</legend>
+
+            <!-- Name -->
+            <div>
+                <label for="name">Enter your name:</label>
+                <input type="text" name="user_name" id="name" autofocus required placeholder="Type your full name here"
+                    title="Please enter your full name">
+            </div>
+
+            <!-- City -->
+            <div>
+                <label for="cityname" title="Please select your city">Which city are you from?</label>
+                <select name="user_city" id="cityname" required>
+                    <option value="" selected disabled>-- Select City --</option>
+                    <option value="pune">Pune</option>
+                    <option value="kolkata">Kolkata</option>
+                    <option value="maharashtra">Maharashtra</option>
+                    <!-- Don't do duplicates -->
+                    <option value="maharashtra">Maharashtra</option>
+                </select>
+            </div>
+        </fieldset>
+
+        <!-- =================================
+            # Personal Info: Optional Fields 
+            ================================= -->
+
+        <fieldset>
+            <legend>Personal Info (Optional):</legend>
+
+            <!-- Gender: As `name` contains the same value, there is no multiple choice -->
+            <div>
+                <div>Select your gender:</div>
+
+                <input type="radio" name="gender" value="male">
+                <label>Male</label>
+
+                <input type="radio" name="gender" value="female">
+                <label>Female</label>
+
+                <input type="radio" name="gender" value="other">
+                <label>Non-binary</label>
+
+                <input type="radio" name="gender" value="" checked>
+                <label>Prefer not to say</label>
+            </div>
+
+            <!-- Pronoun -->
+            <div>
+                <label for="pronoun">How should we call you?</label>
+                <select name="user_pronoun" id="pronoun">
+                    <option value="" selected disabled>-- Select Pronoun --</option>
+                    <option value="he">he</option>
+                    <option value="she">she</option>
+                    <option value="they">they</option>
+                </select>
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label for="email">Enter your email:</label>
+                <input type="email" name="email_address" id="email" placeholder="Type your email here">
+            </div>
+
+            <!-- Phone -->
+            <div>
+                <label for="isd">Phone:</label>
+                <select id="isd" name="country_code">
+                    <option value="+91" selected>+91 (IN)</option>
+                    <option value="+1">+1 (US)</option>
+                    <option value="+44">+44 (UK)</option>
+                </select>
+                <input type="tel" name="phone_number" placeholder="9876XXXXXX" pattern="[0-9]{10}" maxlength="10"
+                    minlength="10" title="Enter your mobile number">
+            </div>
+        </fieldset>
+
+        <!-- ===========================
+            # Feedback: Required Fields
+            ========================== -->
+
+        <fieldset>
+            <legend>Rate your experience:</legend>
+
+            <!-- Rating -->
+            <div title="Please rate your experience">
+                <input type="radio" id="star1" name="rating" value="1" hidden />
+                <label for="star1" title="1 star">★</label>
+
+                <input type="radio" id="star2" name="rating" value="2" hidden />
+                <label for="star2" title="2 stars">★</label>
+
+                <input type="radio" id="star3" name="rating" value="3" hidden />
+                <label for="star3" title="3 stars">★</label>
+
+                <input type="radio" id="star4" name="rating" value="4" />
+                <label for="star4" title="4 stars">★</label>
+
+                <input type="radio" id="star5" name="rating" value="5" />
+                <label for="star5" title="5 stars">★</label>
+            </div>
+
+            <!-- Message -->
+            <div>
+                <label for="comment">How was your experience?</label><br>
+                <textarea name="comment" rows="4" cols="30" placeholder="We are delighted to hear from you..."></textarea>
+            </div>
+
+            <!-- Newsletter -->
+            <div>
+                <input type="checkbox" name="newsletter" id="newsletter" value="yes" checked>
+                <label for="newsletter">Subscribe for Newsletter</label>
+            </div>
+        </fieldset>
+
+        <!-- =============
+            # Submit Form
+            ============ -->
+
+        <fieldset>
+            <legend>Fake Captcha:</legend>
+
+            <!-- Fake Captcha: As `name` contains different values, there is multiple choice -->
+            <div>
+                <p>Which one(s) is/are correct?</p>
+
+                <!-- C + O2 → CO2 -->
+                <input type="radio" name="captcha_1" id="cap1">
+                <label for="cap1">
+                    C + O<sub>2</sub> → CO<sub>2</sub>
+                </label>
+
+                <!-- If x = 25, x ^ 2 = 625 -->
+                <input type="radio" name="captcha_2" id="cap2">
+                <label for="cap2">
+                    If <var>x</var> = 25, <var>x<sup>2</sup></var> = 625
+                </label>
+            </div>
+
+            <!-- Greeting -->
+            <p>
+                Thank you for sharing a minute with us "&gt; @ ^ o ^ @ &lt;"
+            </p>
+
+            <!-- Form Action Buttons -->
+            <div>
+                <button type="submit">Submit</button>
+                <button type="button">Save your progress</button>
+                <button type="reset">Re-enter details</button>
+            </div>
+        </fieldset>
+    </form>
+</body>
+
+</html>

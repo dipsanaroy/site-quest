@@ -1,0 +1,114 @@
+<!-- ==========%%%%%%%%%%| 012 |%%%%%%%%%%==========
+
+    # Goal: Embed audio, video, and another page
+
+    ---
+
+    # Instructions:
+
+        1. Create a heading for an audio section
+        2. Under it, add a local audio with controls, autoplay, muted, and loop
+        3. Then, add a remote audio with controls only
+        4. Then, add two broken audios that points nowhere
+        5. Repeat the same for video — local, remote, two broken, and two YouTube videos using its embed code
+        6. Create a heading for a webpage section
+        8. Under it, embed local webpage: "https://www.example.com" with an iframe
+
+    ---
+
+    # Hint:
+
+        <h1>My Favorite Audios</h1>
+        <section>
+            <h2>Local Audios</h2>
+            ...
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audio and Video</title>
+    <link rel="stylesheet" href="../g-dark-mode.css">
+</head>
+
+<body>
+    <h1>My Favorite Audios</h1><hr>
+    <section>
+        <h2>Local Audios</h2>
+        <div>
+            <audio controls autoplay muted loop>
+                <source src="./assets/audio/mp3/sample-3s.mp3" type="audio/mpeg">
+                <source src="./assets/audio/ogg/sample-3s.ogg" type="audio/ogg">
+                Your browser doesn't support audio.
+            </audio>
+        </div>
+        
+        <h2>Remote Audios</h2>
+        <div>
+            <audio controls>
+                <source src="https://samplelib.com/mp3/sample-5s.mp3" type="audio/mpeg">
+                Your browser doesn't support audio.
+            </audio>
+        </div>
+        
+        <h2>No Audio</h2>
+        <div>
+            <audio controls src="#">Audio doesn't exist.</audio>
+            <audio controls src="./assets/audio/mp3/sample.mp3">Incorrect audio source.</audio>
+        </div>
+    </section>
+    
+    <hr>
+    
+    <h1>My Favorite Videos</h1><hr>
+    <section>
+        <h2>Local Videos</h2>
+        <div>
+            <video width="300" controls autoplay muted loop>
+                <source src="./assets/video/mp4/jigglypuff.mp4" type="video/mp4">
+                <source src="./assets/video/mp4/jigglypuff.mov" type="video/quicktime">
+                Your browser doesn't support video.
+            </video>
+        </div>
+        
+        <h2>Remote Videos</h2>
+        <div>
+            <video height="170" controls>
+                <source src="https://samplelib.com/mp4/sample-5s-360p.mp4" type="video/mp4">
+                Your browser doesn't support video.
+            </video>
+        </div>
+
+        <h2>No Video</h2>
+        <div>
+            <video controls src="">Video doesn't exist.</video>
+            <video controls src="./assets/audio/mp3/sample-3s.ogg">Incorrect video source.</video>
+        </div>
+
+        <h2>YouTube Videos</h2>
+        <div>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/7KdqnAuzBxM?si=Vk1i-pIMg9rp-msE"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/SbvAaDN1bpE?si=bIQ9mbX-0NOqlQpH"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
+    <hr>
+
+    <h1>Webpage</h1>
+    <section>
+        <iframe height="400" width="300" src="https://www.example.com" frameborder="10"></iframe>
+    </section>
+</body>
+
+</html>
