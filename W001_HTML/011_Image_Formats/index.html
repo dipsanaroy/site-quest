@@ -1,0 +1,41 @@
+<!-- ==========%%%%%%%%%%| 011 |%%%%%%%%%%==========
+
+    # Goal: Embed two SVG circles and an AVIF wallpaper
+
+    ---
+
+    # Instructions:
+
+        1. Create an SVG with a blue circle with red borders
+        2. Add the same circle again with green borders, this time as an external .svg image file
+        3. Add an AVIF wallpaper below both circles
+
+    ---
+
+    # Hint: Copy-paste that circle example shown in README.md and change the stroke value to "red" or "green"
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two circles on a wallpaper</title>
+    <link rel="stylesheet" href="../g-dark-mode.css">
+</head>
+
+<body>
+    <!-- SVG in HTML -->
+    <svg height="100" width="100">
+        <circle cx="50" cy="50" r="40" stroke="red" stroke-width="3" fill="blue" />
+    </svg>
+
+    <!-- SVG as a file -->
+    <img src="./img.svg" alt="Blue circle with green borders">
+
+    <!-- Regular avif image: notice the default behavior? -->
+    <img src="../005_Metadata/assets/preview.avif" alt="Jigglypuff desktop wallpaper">
+</body>
+
+</html>

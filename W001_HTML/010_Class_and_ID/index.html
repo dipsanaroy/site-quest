@@ -1,0 +1,99 @@
+<!-- ==========%%%%%%%%%%| 010 |%%%%%%%%%%==========
+
+    # Goal: Build a sandwich, layer by layer — and label every layer
+
+    ---
+
+    # Instructions:
+
+        1. Create four divs with the class "bread"
+        2. Between them add a div with the class "salt"
+        3. After salt, add a div with the class "salad"
+        4. After that add a div with the ID "tomato"
+        5. After that add another div with the class "salad"
+        6. After that add a div with the class "pepper"
+        7. In a style block in head, color them using VS Code suggestions
+        8. At the bottom, add one span with a class and one with an ID
+
+    ---
+
+    # Explanation:
+
+        Just like salt and pepper in real life, these divs won't show — no text means no background to paint.
+
+    ---
+
+    # Write them faster:
+
+        Shorthand + Enter (VS Code):
+        1. div.className
+        2. div#IDName
+        3. div.className*4
+
+        ... and so on
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Me A Sandwich</title>
+    <style>
+        /* Sandwich: Visible Layer */
+        .bread {
+            background-color: burlywood;
+        }
+        
+        .salad {
+            background-color: lightgreen;
+        }
+        
+        #tomato {
+            background-color: red;
+        }
+        
+        /* Sandwich: Invisible Layer */
+        .salt {
+            background-color: white;
+        }
+
+        .pepper {
+            background-color: black;
+        }
+
+        /* class and id */
+        .class {
+            background-color: blue;
+        }
+
+        #id {
+            background-color: green;
+        }
+    </style>
+    <link rel="stylesheet" href="../g-dark-mode.css">
+</head>
+
+<body>
+    <!-- Two loaves of bread with salt-->
+    <div class="bread">Bread</div>
+    <div class="bread">Bread</div>
+    <div class="salt"></div>
+    
+    <!-- Two salads and a tomato -->
+    <div class="salad">Salad</div>
+    <div id="tomato">Tomato</div>
+    <div class="salad">Salad</div>
+    
+    <!-- Two loaves of bread with pepper -->
+    <div class="bread">Bread</div>
+    <div class="bread">Bread</div>
+    <div class="pepper"></div>
+
+    <!-- Yes, you can! But it's not a good practice -->
+    <span class="class">Hi! I am a span of class "class"</span>
+    <span id="id">Hi! I am a span of id "id"</span>
+</body>
+
+</html>
