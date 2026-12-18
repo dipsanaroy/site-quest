@@ -248,6 +248,52 @@ Every change — **even a one-word fix** — goes through a Pull Request. There 
 
 ---
 
+## Git Commit Conventions
+
+This repository uses a custom commit convention to distinguish learning examples, documentation, assets, and maintenance work.
+
+Following this convention is not compulsory. It is simply a way to keep commit history cleaner and easier to understand over time. Small inconsistencies are fine; the goal is consistency, not perfection.
+
+Prefer concise and specific commit descriptions.
+
+### Format
+
+```text
+<type>(<branch_name>/<scope>): <description>
+```
+
+### Types
+
+| Type | Purpose |
+| --- | --- |
+| `learn` | Changes to learning examples or exercises |
+| `docs` | Documentation and README changes |
+| `assets` | Adding or updating repository assets |
+| `fix` | Correcting errors in existing examples |
+| `refactor` | Restructuring without changing behavior |
+| `chore` | General maintenance |
+
+### Scopes
+
+The branch name identifies where the change belongs in the repository, while the scope identifies the relevant technology or area.
+
+Examples: `html`, `css`, `js`, `git`.
+
+Use `root` for repository-level changes that do not belong to a particular learning branch.
+
+### Examples
+
+```text
+learn(1_html/html): update social preview metadata examples
+learn(3_js/js): add array iteration examples
+docs(root/html): clarify image format recommendations
+assets(2_css/html): add social preview image
+fix(1_html/css): correct selector specificity example
+chore(root/git): update repository configuration
+```
+
+---
+
 ## Two histories (why the PR-gated flow is a feature, not a flaw)
 
 This structure deliberately maintains **two separate histories**:

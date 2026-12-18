@@ -288,7 +288,10 @@ This property specifies the image that should represent the webpage in the share
 - `property="og:image"` — identifies the preview image field.
 - `content` — specifies the image URL.
 
-The URL should point to an image that the sharing platform can access. A full URL is safest here — the platform fetches the image independently of your page, so a relative path may not resolve correctly.
+The URL should point to an image that the sharing platform can access. A full URL is safest here — if a relative path does not resolve correctly, the platform fetches the image independently.
+
+> [!NOTE]
+> `Absolute URL` path with image types —`JPEG` or `PNG`— is a *safer choice* for social previews.
 
 ### URL
 
@@ -357,6 +360,9 @@ Specifies the image displayed in the card.
 ```
 
 As with `og:image`, a full URL is safest — the platform fetches the image independently.
+
+> [!NOTE]
+> `Absolute URL` path with image types —`JPEG` or `PNG`— is a *safer choice* for social previews.
 
 ### Player
 
